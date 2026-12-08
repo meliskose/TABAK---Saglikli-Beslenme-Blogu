@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tabak | Sağlıklı beslenme rehberi</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html" class="logo">
+      <span class="logo-isaret"></span>
+      <span class="logo-yazi">Tabak</span>
+    </a>
+
+    <nav class="ana-menu" aria-label="Ana menü">
+      <ul class="menu-listesi">
+        <li><a href="index.html" class="aktif">Ana Sayfa</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="tarifler.html">Tarifler</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="iletisim.html">İletişim</a></li>
+      </ul>
+
+      <a href="hesabim.html" class="hesap-dugmesi" aria-label="Hesabım">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="8" r="4"></circle>
+          <path d="M4 21c0-4 4-7 8-7s8 3 8 7"></path>
+        </svg>
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-metin">
+        <span class="etiket">Genel beslenme bilgisi · Kaynaklı yazılar</span>
+        <h1>Sağlıklı beslenmeyi sade bir dille öğren.</h1>
+        <p class="hero-aciklama">Besinler, vitaminler, pratik tarifler ve kolay hesaplayıcılar tek yerde. Her yazının sonunda kaynakları bulabilirsin.</p>
+
+        <form class="arama-formu" action="blog.html" role="search">
+          <label for="arama-kutusu" class="gizli">Yazılarda ara</label>
+          <input type="search" id="arama-kutusu" name="q" placeholder="Yazı veya tarif ara...">
+          <button type="submit">Ara</button>
+        </form>
+      </div>
+
+      <aside class="ipucu-karti" aria-label="Günün beslenme ipucu">
+        <span class="ipucu-baslik">Günün beslenme ipucu</span>
+        <p id="gunun-ipucu">Tabağının yarısını sebze ve meyveyle doldurmayı dene.</p>
+        <span class="ipucu-kaynak" id="ipucu-kaynak">Kaynak: Harvard Healthy Eating Plate</span>
+      </aside>
+    </section>
+
+    <!-- KATEGORİLER -->
+    <section class="kategoriler" aria-label="Kategoriler">
+      <ul class="kategori-listesi">
+        <li><a href="blog.html" class="kategori-etiket aktif">Tümü</a></li>
+        <li><a href="blog.html?kategori=kahvalti" class="kategori-etiket" data-kategori="kahvalti">Kahvaltı</a></li>
+        <li><a href="blog.html?kategori=atistirmalik" class="kategori-etiket" data-kategori="atistirmalik">Sağlıklı atıştırmalık</a></li>
+        <li><a href="blog.html?kategori=vitamin-mineral" class="kategori-etiket" data-kategori="vitamin-mineral">Vitamin ve mineral</a></li>
+        <li><a href="blog.html?kategori=su" class="kategori-etiket" data-kategori="su">Su tüketimi</a></li>
+        <li><a href="blog.html?kategori=pratik-menu" class="kategori-etiket" data-kategori="pratik-menu">Pratik menüler</a></li>
+      </ul>
+    </section>
+
+    <!-- ÖNE ÇIKAN YAZILAR (kartlar js/main.js tarafından oluşturulur) -->
+    <section class="bolum" aria-labelledby="one-cikan-baslik">
+      <div class="bolum-baslik">
+        <h2 id="one-cikan-baslik">Öne çıkan yazılar</h2>
+        <a href="blog.html" class="tumu-link">Tüm yazılar →</a>
+      </div>
+      <div class="one-cikan-izgara" id="one-cikan-yazilar"></div>
+    </section>
+
+    <!-- HIZLI ARAÇLAR -->
+    <section class="bolum" id="araclar" aria-labelledby="araclar-baslik">
+      <div class="bolum-baslik">
+        <h2 id="araclar-baslik">Hızlı araçlar</h2>
+      </div>
+      <p class="bolum-aciklama">Genel bilgi amaçlı tahminler verir; kişiye özel beslenme planı yerine geçmez. Yetişkinler için hazırlanmıştır.</p>
+
+      <div class="arac-izgara">
+        <form class="arac-karti" id="vki-formu" novalidate>
+          <h3>Vücut Kitle İndeksi</h3>
+          <div class="alan">
+            <label for="vki-boy">Boy (cm)</label>
+            <input type="number" id="vki-boy" inputmode="decimal" step="any" placeholder="170">
+          </div>
+          <div class="alan">
+            <label for="vki-kilo">Kilo (kg)</label>
+            <input type="number" id="vki-kilo" inputmode="decimal" step="any" placeholder="65">
+          </div>
+          <button type="submit" class="buton">Hesapla</button>
+          <div class="sonuc" id="vki-sonuc" aria-live="polite">Sonuç burada görünecek</div>
+        </form>
+
+        <form class="arac-karti" id="su-formu" novalidate>
+          <h3>Günlük su ihtiyacı</h3>
+          <div class="alan">
+            <label for="su-kilo">Kilo (kg)</label>
+            <input type="number" id="su-kilo" inputmode="decimal" step="any" placeholder="65">
+          </div>
+          <div class="alan">
+            <label for="su-aktivite">Aktivite düzeyi</label>
+            <select id="su-aktivite">
+              <option value="0">Hafif (çoğunlukla oturarak)</option>
+              <option value="350">Orta (düzenli yürüyüş ya da egzersiz)</option>
+              <option value="700">Yüksek (sık ve yoğun egzersiz)</option>
+            </select>
+          </div>
+          <button type="submit" class="buton">Hesapla</button>
+          <div class="sonuc" id="su-sonuc" aria-live="polite">Sonuç burada görünecek</div>
+        </form>
+
+        <form class="arac-karti" id="kalori-formu" novalidate>
+          <h3>Günlük kalori ihtiyacı</h3>
+          <div class="alan">
+            <label for="kal-cinsiyet">Cinsiyet</label>
+            <select id="kal-cinsiyet">
+              <option value="kadin">Kadın</option>
+              <option value="erkek">Erkek</option>
+            </select>
+          </div>
+          <div class="alan">
+            <label for="kal-yas">Yaş</label>
+            <input type="number" id="kal-yas" inputmode="numeric" step="any" placeholder="25">
+          </div>
+          <div class="alan">
+            <label for="kal-boy">Boy (cm)</label>
+            <input type="number" id="kal-boy" inputmode="decimal" step="any" placeholder="170">
+          </div>
+          <div class="alan">
+            <label for="kal-kilo">Kilo (kg)</label>
+            <input type="number" id="kal-kilo" inputmode="decimal" step="any" placeholder="65">
+          </div>
+          <div class="alan">
+            <label for="kal-aktivite">Aktivite düzeyi</label>
+            <select id="kal-aktivite">
+              <option value="1.2">Çok az hareketli</option>
+              <option value="1.375">Hafif aktif (haftada 1–3 gün egzersiz)</option>
+              <option value="1.55">Orta aktif (haftada 3–5 gün egzersiz)</option>
+              <option value="1.725">Çok aktif (haftada 6–7 gün egzersiz)</option>
+            </select>
+          </div>
+          <button type="submit" class="buton">Hesapla</button>
+          <div class="sonuc" id="kal-sonuc" aria-live="polite">Sonuç burada görünecek</div>
+        </form>
+      </div>
+    </section>
+
+    <!-- PRATİK TARİFLER (kartlar js/main.js tarafından oluşturulur) -->
+    <section class="bolum" aria-labelledby="tarifler-baslik">
+      <div class="bolum-baslik">
+        <h2 id="tarifler-baslik">Pratik tarifler</h2>
+        <a href="tarifler.html" class="tumu-link">Tüm tarifler →</a>
+      </div>
+      <div class="kart-izgara" id="tarif-onizleme"></div>
+    </section>
+
+    <!-- QUIZ BANDI -->
+    <section class="bolum" aria-label="Quiz">
+      <div class="quiz-bant">
+        <div>
+          <h2>Beslenme bilgini test et</h2>
+          <p>Kısa sorularla ne kadar bildiğini gör, her sorunun ardından açıklamasını oku.</p>
+        </div>
+        <a href="quiz.html" class="buton buton--koyu">Quiz'e başla</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Bu site bilgilendirme amaçlıdır, tıbbi tavsiye yerine geçmez. Kişiye özel beslenme planı için bir diyetisyene danışın.</p>
+    <p>© 2026 Tabak</p>
+  </footer>
+
+  <script src="js/veri.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

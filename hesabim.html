@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hesabım | Tabak</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html" class="logo">
+      <span class="logo-isaret"></span>
+      <span class="logo-yazi">Tabak</span>
+    </a>
+
+    <nav class="ana-menu" aria-label="Ana menü">
+      <ul class="menu-listesi">
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="tarifler.html">Tarifler</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="iletisim.html">İletişim</a></li>
+      </ul>
+
+      <a href="hesabim.html" class="hesap-dugmesi aktif" aria-label="Hesabım">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="8" r="4"></circle>
+          <path d="M4 21c0-4 4-7 8-7s8 3 8 7"></path>
+        </svg>
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="sayfa-ust">
+      <h1>Hesabım</h1>
+      <p id="profil-selam">Yükleniyor...</p>
+    </div>
+
+    <div class="profil-izgara">
+      <section class="profil-karti" aria-labelledby="profil-baslik">
+        <h2 id="profil-baslik">Profil</h2>
+        <form class="profil-form" id="profil-formu">
+          <div class="alan">
+            <label for="ad-girdisi">Adın</label>
+            <input type="text" id="ad-girdisi" maxlength="30" autocomplete="given-name" placeholder="Adını yaz">
+          </div>
+          <button type="submit" class="buton">Kaydet</button>
+        </form>
+        <p class="form-not">Bilgilerin yalnızca bu tarayıcıda saklanır. Şifre ya da e-posta istenmez; başka bir cihazda görünmez.</p>
+      </section>
+
+      <section class="profil-karti" aria-labelledby="favori-baslik">
+        <h2 id="favori-baslik">Favori tariflerim</h2>
+        <ul class="favori-liste" id="profil-favoriler"></ul>
+        <p id="profil-favori-bos">Henüz favori tarifin yok. <a href="tarifler.html"><strong>Tariflere göz at</strong></a></p>
+      </section>
+
+      <section class="profil-karti" aria-labelledby="quiz-baslik">
+        <h2 id="quiz-baslik">Quiz sonuçlarım</h2>
+        <p id="profil-quiz"></p>
+        <a href="quiz.html" class="buton buton--ikincil">Quiz çöz</a>
+      </section>
+
+      <section class="profil-karti" aria-labelledby="veri-baslik">
+        <h2 id="veri-baslik">Verilerim</h2>
+        <p>Bu tarayıcıda saklanan adını, favorilerini ve quiz sonuçlarını silebilirsin.</p>
+        <button type="button" class="buton buton--ikincil" id="verileri-sil">Tüm verilerimi sil</button>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p>Bu site bilgilendirme amaçlıdır, tıbbi tavsiye yerine geçmez. Kişiye özel beslenme planı için bir diyetisyene danışın.</p>
+    <p>© 2026 Tabak</p>
+  </footer>
+
+  <script src="js/veri.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

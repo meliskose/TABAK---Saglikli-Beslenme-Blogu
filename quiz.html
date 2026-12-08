@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz | Tabak</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html" class="logo">
+      <span class="logo-isaret"></span>
+      <span class="logo-yazi">Tabak</span>
+    </a>
+
+    <nav class="ana-menu" aria-label="Ana menü">
+      <ul class="menu-listesi">
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="tarifler.html">Tarifler</a></li>
+        <li><a href="quiz.html" class="aktif">Quiz</a></li>
+        <li><a href="iletisim.html">İletişim</a></li>
+      </ul>
+
+      <a href="hesabim.html" class="hesap-dugmesi" aria-label="Hesabım">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="8" r="4"></circle>
+          <path d="M4 21c0-4 4-7 8-7s8 3 8 7"></path>
+        </svg>
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="sayfa-ust">
+      <h1>Beslenme bilgini test et</h1>
+      <p>Genel beslenme bilgisini ölçen kısa bir quiz. Sonuçların bu tarayıcıda saklanır.</p>
+    </div>
+
+    <!-- sorular js/main.js tarafından gösterilir -->
+    <div class="quiz-kutu" id="quiz-alani"></div>
+  </main>
+
+  <footer>
+    <p>Bu site bilgilendirme amaçlıdır, tıbbi tavsiye yerine geçmez. Kişiye özel beslenme planı için bir diyetisyene danışın.</p>
+    <p>© 2026 Tabak</p>
+  </footer>
+
+  <script src="js/veri.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
