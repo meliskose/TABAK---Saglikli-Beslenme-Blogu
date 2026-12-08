@@ -1278,6 +1278,35 @@ button.kategori-etiket {
   .quiz-bant {
     padding: 28px 22px;
   }
+  .site-header {
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.ana-menu {
+  width: 100%;
+  justify-content: center;
+  flex-wrap: nowrap;
+  gap: 2px;
+}
+
+.menu-listesi {
+  flex-wrap: nowrap;
+  justify-content: center;
+  gap: 0;
+}
+
+.menu-listesi a {
+  padding: 8px 7px;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.hesap-dugmesi {
+  flex-shrink: 0;
+  margin-left: 2px;
+}
 }
 
 /* Blog fotoğrafları */
